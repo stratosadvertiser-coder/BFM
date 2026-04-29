@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Request a Quote — Brand Foundry Manufacturing</title>
+  <meta name="description" content="Send us your drawings and project details. A senior estimator will reply within one business day with pricing, lead time, and DFM notes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" type="image/png" href="assets/img/logo-gold.png" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html"><img src="assets/img/logo-gold.png" alt="Brand Foundry Manufacturing" /></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav">
+      <a href="index.html">Home</a>
+      <a href="capabilities.html">Capabilities</a>
+      <a href="industries.html">Industries</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="quality.html">Quality</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="quote.html" class="btn btn--primary active">Request a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<section class="quote-section" style="padding: 80px 0;">
+  <div class="container">
+    <div class="quote-grid">
+      <div class="reveal">
+        <div class="breadcrumb"><a href="index.html" style="color: var(--color-peach-deep);">Home</a> &nbsp;/&nbsp; Quote</div>
+        <span class="eyebrow">Start Your Project</span>
+        <h2>Get a quote in 24 hours.</h2>
+        <p class="lead">Send us a drawing, a sketch, or just a description. A senior estimator will respond within one business day with pricing, lead time, and DFM notes.</p>
+        <ul class="quote-list">
+          <li>Free DFM review on every submitted drawing</li>
+          <li>Prototype to high-volume production</li>
+          <li>NDA available on request before review</li>
+          <li>Every quote reviewed by a human, not a portal</li>
+          <li>Materials, tooling, and finishing included in pricing</li>
+        </ul>
+        <p style="margin-top: 32px; padding-top: 24px; border-top: 1px solid rgba(244,201,161,0.2); color: rgba(244,201,161,0.85);">
+          Prefer to talk first? Call <a href="tel:+15555550100" style="color: var(--color-peach); font-weight: 600;">+1 (555) 555-0100</a><br/>
+          Email <a href="mailto:quotes@brandfoundry.example" style="color: var(--color-peach); font-weight: 600;">quotes@brandfoundry.example</a>
+        </p>
+      </div>
+
+      <div class="form-card reveal">
+        <h3>Request a Quote</h3>
+        <p class="sub">Tell us about your project. We'll handle the rest.</p>
+        <form id="quote-form" novalidate>
+          <div class="form-row">
+            <label class="field"><span>Name *</span><input type="text" name="name" required autocomplete="name" /></label>
+            <label class="field"><span>Company *</span><input type="text" name="company" required autocomplete="organization" /></label>
+          </div>
+          <div class="form-row">
+            <label class="field"><span>Work Email *</span><input type="email" name="email" required autocomplete="email" /></label>
+            <label class="field"><span>Phone</span><input type="tel" name="phone" autocomplete="tel" /></label>
+          </div>
+          <label class="field">
+            <span>Industry</span>
+            <select name="industry">
+              <option value="">Select an industry...</option>
+              <option>Automotive</option>
+              <option>Aerospace & Defense</option>
+              <option>Medical Devices</option>
+              <option>Energy & Power</option>
+              <option>Industrial Equipment</option>
+              <option>Consumer Brands</option>
+              <option>Agriculture</option>
+              <option>Telecom & Data</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Primary Process Needed</span>
+            <select name="process">
+              <option value="">Select a process...</option>
+              <option>CNC Machining</option>
+              <option>Casting & Foundry</option>
+              <option>Fabrication</option>
+              <option>Assembly</option>
+              <option>Surface Finishing</option>
+              <option>Multiple / Full program</option>
+              <option>Not sure — recommend something</option>
+            </select>
+          </label>
+          <div class="form-row">
+            <label class="field"><span>Estimated Quantity</span><input type="text" name="quantity" placeholder="e.g. 500/yr or 50K total" /></label>
+            <label class="field"><span>Target Lead Time</span><input type="text" name="leadtime" placeholder="e.g. 6 weeks ARO" /></label>
+          </div>
+          <label class="field"><span>Project Details *</span><textarea name="details" placeholder="Material, tolerances, finish, target use, anything that affects how we quote..." required></textarea></label>
+          <label class="field" for="quote-file"><span>Drawings / Specs (optional)</span></label>
+          <label for="quote-file" class="file-drop" id="quote-file-label">Drop CAD/specs here or click to browse (PDF, STEP, DWG, ZIP — max 25MB)</label>
+          <input id="quote-file" type="file" name="files" multiple style="display:none;" accept=".pdf,.step,.stp,.dwg,.dxf,.zip,.png,.jpg,.jpeg" />
+          <button class="btn btn--primary" type="submit" style="margin-top: 18px;">Submit Quote Request <span class="arrow">→</span></button>
+          <p class="small">By submitting you agree to our privacy policy. NDA available on request — your specs never leave our facility.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><img src="assets/img/logo-gold.png" alt="Brand Foundry Manufacturing" /><p>A full-service precision manufacturing partner.</p></div>
+      <div><h4>Capabilities</h4><ul><li><a href="capabilities.html">CNC Machining</a></li><li><a href="capabilities.html">Casting & Foundry</a></li><li><a href="capabilities.html">Fabrication</a></li><li><a href="capabilities.html">Assembly</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="quality.html">Quality</a></li><li><a href="industries.html">Industries</a></li><li><a href="portfolio.html">Portfolio</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+15555550100">+1 (555) 555-0100</a></li><li><a href="mailto:quotes@brandfoundry.example">quotes@brandfoundry.example</a></li><li>1100 Foundry Way<br />Pittsburgh, PA 15222</li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> Brand Foundry Manufacturing Corporation.</span><span><a href="#">Privacy</a> · <a href="#">Terms</a></span></div>
+  </div>
+</footer>
+<div class="sticky-cta"><a href="tel:+15555550100" class="btn btn--ghost">Call</a><a href="#" class="btn btn--primary">Submit Above ↑</a></div>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
